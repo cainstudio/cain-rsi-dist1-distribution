@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.rsi_dist1.prereg.v1",
+ "study": "RSI-DIST-1",
+ "title": "The memory requirement is a property of the task distribution",
+ "frozen_at": "2026-12-04T18:19:40.705211Z",
+ "salt_commitment": "d3c4bcdeee7d0689a381dd7dc77ef16e66f45a0c174f1cdf218560f6ba8ba3b2",
+ "design": {
+  "substrate": "8 permutations on 32 points; depth-4 targets; depth-2/3 library items",
+  "banks": [
+   "SHARED",
+   "INDEP"
+  ],
+  "caps": [
+   8,
+   16,
+   24,
+   32,
+   48,
+   56
+  ],
+  "salts": [
+   "dist-alpha",
+   "dist-beta"
+  ],
+  "sealed_n": 64,
+  "dev_n": 32,
+  "rows": 24
+ },
+ "hypotheses": {
+  "H1_shared_reaches_90_at_16": {
+   "threshold": 0.9,
+   "cap": 16
+  },
+  "H2_indep_below_60_at_16": {
+   "threshold": 0.6,
+   "cap": 16
+  },
+  "H3_shared_beats_indep_at_32": {
+   "sesoi": 0.2,
+   "cap": 32
+  },
+  "H4_monotone": {
+   "cap": "all"
+  }
+ },
+ "falsifiers": {
+  "H1": "SHARED(16) < 0.90",
+  "H2": "INDEP(16) >= 0.60",
+  "H3": "SHARED(32) - INDEP(32) < 0.20",
+  "H4": "coverage decreases with cap"
+ },
+ "prediction": "a shared-motif family needs an order of magnitude fewer stored behaviours than an independent one; the requirement is task redundancy, not raw memory.",
+ "honesty": [
+  "constructed permutation substrate",
+  "deterministic",
+  "same team",
+  "0 external attestations"
+ ]
+}

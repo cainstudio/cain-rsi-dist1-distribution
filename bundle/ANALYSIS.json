@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.rsi_dist1.analysis.v1",
+ "study": "RSI-DIST-1",
+ "generated_at": "2026-12-04T18:20:33.888494Z",
+ "cells": {
+  "SHARED|8": 0.0,
+  "SHARED|16": 1.0,
+  "SHARED|24": 1.0,
+  "SHARED|32": 1.0,
+  "SHARED|48": 1.0,
+  "SHARED|56": 1.0,
+  "INDEP|8": 0.0,
+  "INDEP|16": 0.0078,
+  "INDEP|24": 0.0508,
+  "INDEP|32": 0.1484,
+  "INDEP|48": 0.4004,
+  "INDEP|56": 0.5508
+ },
+ "hypotheses": {
+  "H1_shared_reaches_90_at_16": {
+   "value": 1.0,
+   "threshold": 0.9,
+   "decision": "CONFIRMED"
+  },
+  "H2_indep_below_60_at_16": {
+   "value": 0.0078,
+   "threshold": 0.6,
+   "decision": "CONFIRMED"
+  },
+  "H3_shared_beats_indep_at_32": {
+   "mean_diff": 0.8516,
+   "sesoi": 0.2,
+   "decision": "CONFIRMED"
+  },
+  "H4_monotone": {
+   "decision": "CONFIRMED"
+  }
+ },
+ "verdicts": {
+  "H1_shared_reaches_90_at_16": "CONFIRMED",
+  "H2_indep_below_60_at_16": "CONFIRMED",
+  "H3_shared_beats_indep_at_32": "CONFIRMED",
+  "H4_monotone": "CONFIRMED"
+ },
+ "verdict": "DISTRIBUTION_LAW_CONFIRMED",
+ "finding": "A shared-motif family reaches 1.00 coverage with 16 stored behaviours (INDEP 0.01); at 32 behaviours the gap is 0.85. The memory requirement is a property of task redundancy.",
+ "counts": {
+  "rows": 96,
+  "worlds": 8,
+  "caps": 6
+ },
+ "limit": "constructed permutation substrate; 8 worlds (4 per salt); the SHARED motif set is fixed per world and shared by dev and sealed by construction; same team; 0 external attestations."
+}

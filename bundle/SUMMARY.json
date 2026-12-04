@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.rsi_dist1.summary.v1",
+ "cells": {
+  "SHARED|8": {
+   "mean": 0.0,
+   "n": 8
+  },
+  "SHARED|16": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "SHARED|24": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "SHARED|32": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "SHARED|48": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "SHARED|56": {
+   "mean": 1.0,
+   "n": 8
+  },
+  "INDEP|8": {
+   "mean": 0.0,
+   "n": 8
+  },
+  "INDEP|16": {
+   "mean": 0.0078,
+   "n": 8
+  },
+  "INDEP|24": {
+   "mean": 0.0508,
+   "n": 8
+  },
+  "INDEP|32": {
+   "mean": 0.1484,
+   "n": 8
+  },
+  "INDEP|48": {
+   "mean": 0.4004,
+   "n": 8
+  },
+  "INDEP|56": {
+   "mean": 0.5508,
+   "n": 8
+  }
+ },
+ "rows": 96,
+ "wall_s": 2.08
+}
